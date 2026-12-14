@@ -730,8 +730,8 @@ h1, h2, h3, h4, h5, h6 {
 
 .services__grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-8);
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
 }
 
 .service-card {
@@ -750,20 +750,24 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .service-card--featured {
-    grid-column: span 2;
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: var(--space-12);
-    padding: var(--space-12);
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: var(--space-8);
+    padding: var(--space-10);
+    text-align: center;
 }
 
 .service-card--featured-reverse {
-    direction: rtl;
+    direction: ltr;
 }
 
 .service-card--featured-reverse > * {
     direction: ltr;
+}
+
+.service-card--featured .service-card__visual {
+    order: -1;
 }
 
 .service-card__visual {
@@ -1780,31 +1784,6 @@ h1, h2, h3, h4, h5, h6 {
         display: none;
     }
     
-    .services__grid {
-        grid-template-columns: 1fr;
-    }
-    
-    .service-card--featured {
-        grid-template-columns: 1fr;
-        text-align: center;
-    }
-    
-    .service-card--featured-reverse {
-        direction: ltr;
-    }
-    
-    .service-card--featured .service-card__visual {
-        order: -1;
-    }
-    
-    .service-card__content {
-        padding: var(--space-6);
-    }
-    
-    .service-card--featured .service-card__content {
-        padding: var(--space-4) 0 0;
-    }
-    
     .about__container {
         grid-template-columns: 1fr;
         gap: var(--space-10);
@@ -1941,17 +1920,27 @@ h1, h2, h3, h4, h5, h6 {
     
     .header__nav-list {
         flex-direction: column;
-        align-items: flex-start;
-        gap: var(--space-1);
+        align-items: stretch;
+        gap: var(--space-4);
         width: 100%;
     }
     
     .header__nav-link {
         font-size: var(--font-size-lg);
         font-weight: var(--font-weight-semibold);
-        padding: var(--space-4) 0;
+        padding: var(--space-5) var(--space-4);
         width: 100%;
         color: var(--color-text-primary);
+        border-radius: var(--radius-md);
+        background-color: transparent;
+        transition: all var(--transition-fast);
+    }
+    
+    .header__nav-link:hover,
+    .header__nav-link:focus,
+    .header__nav-link:active {
+        background-color: var(--color-accent-red-light);
+        color: var(--color-accent-red);
     }
     
     .header__nav-link::after {
@@ -2026,10 +2015,6 @@ h1, h2, h3, h4, h5, h6 {
     }
     
     .service-card {
-        padding: var(--space-6);
-    }
-    
-    .service-card--featured {
         padding: var(--space-6);
     }
     
