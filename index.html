@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ДокАрт — ремонт принтеров и МФУ, заправка и восстановление картриджей, расходные материалы. Новосибирск, Академгородок, проспект Академика Лаврентьева, 6">
+    <meta name="keywords" content="ремонт оргтехники Новосибирск, ремонт принтеров Новосибирск, заправка картриджей Новосибирск, заправка картриджей Академгородок, ремонт МФУ Академгородок, расходные материалы для оргтехники">
+    <title>ДокАрт — ремонт оргтехники и заправка картриджей в Новосибирске</title>
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ДокАрт — ремонт оргтехники и заправка картриджей в Новосибирске">
+    <meta property="og:description" content="ДокАрт — ремонт принтеров и МФУ, заправка и восстановление картриджей, расходные материалы. Новосибирск, Академгородок, проспект Академика Лаврентьева, 6">
+    <meta property="og:image" content="./assets/logo.jpg">
+    <meta property="og:url" content="https://docart-nsk.ru/">
+    <meta property="og:site_name" content="ДокАрт">
+    
+    <!-- Schema.org LocalBusiness -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "ДокАрт",
+        "description": "Торгово-сервисная компания, специализирующаяся на обслуживании оргтехники и обеспечении клиентов расходными материалами",
+        "url": "https://docart-nsk.ru/",
+        "telephone": "+73833356246",
+        "email": "2013@mail.ru",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "проспект Академика Лаврентьева, 6, офис 2",
+            "addressLocality": "Новосибирск",
+            "addressRegion": "Новосибирская область",
+            "postalCode": "630090",
+            "addressCountry": "RU"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 54.851335,
+            "longitude": 83.102410
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+                "opens": "10:30",
+                "closes": "18:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Friday",
+                "opens": "10:30",
+                "closes": "17:00"
+            }
+        ],
+        "priceRange": "₽₽",
+        "currenciesAccepted": "RUB",
+        "paymentAccepted": "Cash, Credit Card, Bank Transfer",
+        "areaServed": "Новосибирск, Академгородок"
+    }
+    </script>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="./assets/logo.jpg">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header" role="banner">
+        <div class="container header__container">
+            <a href="#" class="header__logo" aria-label="ДокАрт — главная">
+                <img src="./assets/logo.jpg" alt="Логотип компании ДокАрт" class="header__logo-img" loading="eager" width="160" height="40">
+            </a>
+            
+            <nav class="header__nav" id="nav" aria-label="Основная навигация">
+                <ul class="header__nav-list">
+                    <li><a href="#services" class="header__nav-link">Услуги</a></li>
+                    <li><a href="#about" class="header__nav-link">О компании</a></li>
+                    <li><a href="#advantages" class="header__nav-link">Преимущества</a></li>
+                    <li><a href="#reviews" class="header__nav-link">Отзывы</a></li>
+                    <li><a href="#contacts" class="header__nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header__contacts">
+                <a href="tel:+73833356246" class="header__phone" aria-label="Позвонить: +7 (383) 335-62-46">
+                    <svg class="header__phone-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <span>+7 (383) 335-62-46</span>
+                </a>
+                <a href="tel:+73833356246" class="btn btn--primary header__btn">Позвонить</a>
+            </div>
+            
+            <button class="header__burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav" type="button">
+                <span class="header__burger-line" aria-hidden="true"></span>
+                <span class="header__burger-line" aria-hidden="true"></span>
+                <span class="header__burger-line" aria-hidden="true"></span>
+            </button>
+        </div>
+    </header>
+    
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero" aria-labelledby="hero-title">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <span class="hero__badge">Новосибирск · Академгородок</span>
+                    <h1 id="hero-title" class="hero__title">Ремонт оргтехники и заправка картриджей в Новосибирске</h1>
+                    <p class="hero__subtitle">Помогаем вашей офисной технике работать без перебоев. Ремонт, обслуживание и расходные материалы в одном месте</p>
+                    <div class="hero__actions">
+                        <a href="#services" class="btn btn--primary btn--lg">Наши услуги</a>
+                        <a href="tel:+73833356246" class="btn btn--outline btn--lg">Позвонить</a>
+                    </div>
+                    <address class="hero__address">Адрес: проспект Академика Лаврентьева, 6</address>
+                </div>
+                <div class="hero__visual">
+                    <div class="hero__image-wrapper">
+                        <img src="./assets/engineer.jpg" alt="Инженер ДокАрт проводит ремонт МФУ" class="hero__image" loading="eager" width="600" height="700">
+                        <div class="hero__badge-card">
+                            <span>Профессиональный подход к каждой детали</span>
+                        </div>
+                    </div>
+                    <div class="hero__accent-shape" aria-hidden="true"></div>
+                </div>
+            </div>
+            <div class="hero__scroll-hint" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 5v14M19 12l-7 7-7-7"/>
+                </svg>
+            </div>
+        </section>
+        
+        <!-- Services Section -->
+        <section class="services" id="services" aria-labelledby="services-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-label">Что мы делаем</span>
+                    <h2 id="services-title" class="section-title">Всё для бесперебойной работы вашей техники</h2>
+                    <p class="section-subtitle">Решаем задачи, связанные с печатью, обслуживанием и обеспечением оргтехники</p>
+                </header>
+                <div class="services__grid">
+                    <!-- Service 1 - Large featured -->
+                    <article class="service-card service-card--featured" data-service="repair">
+                        <div class="service-card__visual">
+                            <div class="service-card__icon" aria-hidden="true">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                    <path d="M8 21h8"></path>
+                                    <path d="M12 17v4"></path>
+                                    <path d="M2 9h20"></path>
+                                    <circle cx="12" cy="10" r="2"></circle>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="service-card__content">
+                            <h3 class="service-card__title">Ремонт оргтехники</h3>
+                            <p class="service-card__description">Диагностика, обслуживание и ремонт принтеров, МФУ и другой офисной техники</p>
+                            <a href="#contacts" class="service-card__link">Уточнить детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></svg></a>
+                        </div>
+                    </article>
+                    
+                    <!-- Service 2 -->
+                    <article class="service-card" data-service="refill">
+                        <div class="service-card__icon" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M15.5 8c0-2.5-2-4-4.5-4S6.5 5.5 6.5 8"></path>
+                                <path d="M10 8v12.5"></path>
+                                <path d="M2.5 18H22"></path>
+                                <path d="M7 15h10"></path>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">Заправка картриджей</h3>
+                        <p class="service-card__description">Заправка картриджей для лазерных принтеров и МФУ. Помогаем восстановить качество печати</p>
+                        <a href="#contacts" class="service-card__link">Уточнить <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></svg></a>
+                    </article>
+                    
+                    <!-- Service 3 -->
+                    <article class="service-card" data-service="restore">
+                        <div class="service-card__icon" aria-hidden="true">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">Восстановление картриджей</h3>
+                        <p class="service-card__description">Обслуживание, замена изношенных элементов и восстановление работоспособности картриджей</p>
+                        <a href="#contacts" class="service-card__link">Уточнить <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></svg></a>
+                    </article>
+                    
+                    <!-- Service 4 - Large featured -->
+                    <article class="service-card service-card--featured service-card--featured-reverse" data-service="supplies">
+                        <div class="service-card__content">
+                            <h3 class="service-card__title">Расходные материалы</h3>
+                            <p class="service-card__description">Подбор и продажа расходных материалов для принтеров и другой офисной техники</p>
+                            <a href="#contacts" class="service-card__link">Уточнить детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></svg></a>
+                        </div>
+                        <div class="service-card__visual">
+                            <div class="service-card__icon" aria-hidden="true">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                                </svg>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Section -->
+        <section class="about" id="about" aria-labelledby="about-title">
+            <div class="container about__container">
+                <div class="about__visual">
+                    <div class="about__image-wrapper">
+                        <img src="./assets/engineer.jpg" alt="Инженер ДокАрт при работе с оргтехникой" class="about__image" loading="lazy" width="500" height="600">
+                    </div>
+                    <div class="about__accent-bar" aria-hidden="true"></div>
+                    <div class="about__stats">
+                        <div class="about__stat">
+                            <span class="about__stat-value">30+</span>
+                            <span class="about__stat-label">Более 30 лет опыта</span>
+                        </div>
+                        <div class="about__stat">
+                            <span class="about__stat-value">5000+</span>
+                            <span class="about__stat-label">клиентов</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about__content">
+                    <span class="section-label">О нас</span>
+                    <h2 id="about-title" class="section-title">ДокАрт — когда техника должна работать</h2>
+                    <div class="about__text">
+                        <p>ДокАрт — торгово-сервисная компания в Новосибирске, специализирующаяся на обслуживании оргтехники и обеспечении клиентов расходными материалами.</p>
+                        <p>Мы помогаем решать задачи, связанные с ремонтом печатающей техники, обслуживанием картриджей и подбором необходимых расходных материалов.</p>
+                        <p>Для нас важно не просто устранить неисправность, а предложить клиенту грамотное решение его задачи.</p>
+                    </div>
+                    <blockquote class="about__quote">
+                        <span class="quote-mark" aria-hidden="true">«</span>
+                        <span>Профессионализм начинается с внимания к деталям</span>
+                        <span class="quote-mark" aria-hidden="true">»</span>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Advantages Section -->
+        <section class="advantages" id="advantages" aria-labelledby="advantages-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-label">Почему выбирают нас</span>
+                    <h2 id="advantages-title" class="section-title">Комплексный подход к обслуживанию оргтехники</h2>
+                </header>
+                <div class="advantages__list">
+                    <article class="advantage-item">
+                        <div class="advantage-item__number">01</div>
+                        <div class="advantage-item__content">
+                            <div class="advantage-item__icon" aria-hidden="true">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                                    <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                                    <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                                    <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                                </svg>
+                            </div>
+                            <h3 class="advantage-item__title">Комплексные услуги</h3>
+                            <p class="advantage-item__description">Ремонт, заправка и расходные материалы в одном месте. Не нужно искать разных подрядчиков — решаем все вопросы с оргтехникой комплексно.</p>
+                        </div>
+                    </article>
+                    <article class="advantage-item">
+                        <div class="advantage-item__number">02</div>
+                        <div class="advantage-item__content">
+                            <div class="advantage-item__icon" aria-hidden="true">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="advantage-item__title">Профессиональный подход</h3>
+                            <p class="advantage-item__description">Внимание к деталям и качеству выполнения работ. Каждый инженер проходит регулярную сертификацию и работает по проверенным регламентам.</p>
+                        </div>
+                    </article>
+                    <article class="advantage-item">
+                        <div class="advantage-item__number">03</div>
+                        <div class="advantage-item__content">
+                            <div class="advantage-item__icon" aria-hidden="true">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                                </svg>
+                            </div>
+                            <h3 class="advantage-item__title">Решение задач бизнеса</h3>
+                            <p class="advantage-item__description">Помощь с обслуживанием офисной и печатающей техники. Понимаем бизнес-процессы и предлагаем решения, которые экономят время и деньги.</p>
+                        </div>
+                    </article>
+                    <article class="advantage-item">
+                        <div class="advantage-item__number">04</div>
+                        <div class="advantage-item__content">
+                            <div class="advantage-item__icon" aria-hidden="true">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                    <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12l2 0M20 12l2 0"></path>
+                                </svg>
+                            </div>
+                            <h3 class="advantage-item__title">Удобное расположение</h3>
+                            <p class="advantage-item__description">Находимся в Академгородке на проспекте Академика Лаврентьева, 6. Легко добраться на личном и общественном транспорте, есть парковка.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Reviews Section -->
+        <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-label">Отзывы клиентов</span>
+                    <h2 id="reviews-title" class="section-title">Что ценят клиенты</h2>
+                </header>
+                <div class="reviews__slider" data-reviews>
+                    <div class="reviews__track">
+                        <article class="review-card">
+                            <div class="review-card__header">
+                                <div class="review-card__stars" aria-label="Рейтинг 5 из 5">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                </div>
+                            </div>
+                            <p class="review-card__text">«Сотрудничаем с ДокАрт больше года. Заправляем у них картриджи для Kyocera и пару раз чинили наш офисный МФУ. Нравится, что всё четко, без навязывания лишних деталей, а бухгалтерия всегда вовремя получает закрывающие документы»</p>
+                            <div class="review-card__meta">
+                                <span class="review-card__author">Андрей, офис-менеджер</span>
+                                <span class="review-card__divider" aria-hidden="true">·</span>
+                                <time class="review-card__date" datetime="2024-11">ноябрь 2024</time>
+                            </div>
+                        </article>
+                        <article class="review-card">
+                            <div class="review-card__header">
+                                <div class="review-card__stars" aria-label="Рейтинг 5 из 5">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                </div>
+                            </div>
+                            <p class="review-card__text">«Очень удобно, что ребята сидят прямо в здании ВЦ на Лаврентьева, 6. Принес картридж от HP — заправили за 15 минут, распечатали тестовый лист, всё чисто и без полос. Рекомендую»</p>
+                            <div class="review-card__meta">
+                                <span class="review-card__author">Елена, администратор</span>
+                                <span class="review-card__divider" aria-hidden="true">·</span>
+                                <time class="review-card__date" datetime="2024-10">октябрь 2024</time>
+                            </div>
+                        </article>
+                        <article class="review-card">
+                            <div class="review-card__header">
+                                <div class="review-card__stars" aria-label="Рейтинг 5 из 5">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></svg>
+                                </div>
+                            </div>
+                            <p class="review-card__text">«Перестал захватывать бумагу принтер на ресепшене, работа встала. Позвонили в ДокАрт, инженер приехал в тот же день, заменил ролики на месте. Работает как новый!»</p>
+                            <div class="review-card__meta">
+                                <span class="review-card__author">Дмитрий, руководитель отдела</span>
+                                <span class="review-card__divider" aria-hidden="true">·</span>
+                                <time class="review-card__date" datetime="2024-09">сентябрь 2024</time>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="reviews__nav" aria-label="Навигация отзывов">
+                        <button class="reviews__btn reviews__btn--prev" aria-label="Предыдущий отзыв" type="button">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+                        </button>
+                        <div class="reviews__dots" aria-label="Выбрать отзыв"></div>
+                        <button class="reviews__btn reviews__btn--next" aria-label="Следующий отзыв" type="button">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contacts Section -->
+        <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-label">Связаться с нами</span>
+                    <h2 id="contacts-title" class="section-title">Будем рады помочь</h2>
+                </header>
+                <div class="contacts__container">
+                    <div class="contacts__info">
+                        <div class="contacts__card">
+                            <h3 class="contacts__name">ДокАрт</h3>
+                            <address class="contacts__address">
+                                г. Новосибирск, проспект Академика Лаврентьева, 6,<br>офис 2, первый этаж
+                            </address>
+                            <div class="contacts__details">
+                                <a href="tel:+73833356246" class="contacts__link">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                    <span>+7 (383) 335-62-46</span>
+                                </a>
+                                <a href="mailto:2013@mail.ru" class="contacts__link">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                    <span>2013@mail.ru</span>
+                                </a>
+                                <div class="contacts__link contacts__link--schedule">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <polyline points="12 6 12 12 16 14"></polyline>
+                                    </svg>
+                                    <span>Пн–Пт: 10:30–18:00, Сб–Вс: выходной</span>
+                                </div>
+                            </div>
+                            <div class="contacts__actions">
+                                <a href="tel:+73833356246" class="btn btn--primary btn--lg">Позвонить</a>
+                                <a href="mailto:2013@mail.ru" class="btn btn--outline btn--lg">Написать на email</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contacts__map-wrapper">
+                        <div class="contacts__map" id="map" aria-label="Карта местоположения ДокАрт">
+                            <iframe 
+                                src="https://yandex.ru/map-widget/v1/?ll=83.102410%2C54.851335&z=16&l=map&lang=ru_RU&pt=83.102410%2C54.851335%2Cpm2rdm"
+                                width="100%" 
+                                height="100%" 
+                                frameborder="0" 
+                                allowfullscreen="true"
+                                loading="lazy"
+                                title="Местоположение ДокАрт на карте">
+                            </iframe>
+                        </div>
+                        <a href="https://yandex.ru/maps/?rtext=~54.851335%2C83.102410&rtt=mt" target="_blank" rel="noopener" class="btn btn--secondary btn--map-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                            </svg>
+                            Построить маршрут
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer" id="footer" role="contentinfo">
+        <div class="container footer__container">
+            <div class="footer__main">
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo" aria-label="ДокАрт — главная">
+                        <img src="./assets/logo.jpg" alt="Логотип компании ДокАрт" class="footer__logo-img" loading="lazy" width="180" height="45">
+                    </a>
+                    <p class="footer__description">Торгово-сервисная компания, специализирующаяся на обслуживании оргтехники и обеспечении клиентов расходными материалами в Новосибирске.</p>
+                </div>
+                <nav class="footer__nav" aria-label="Навигация по сайту">
+                    <h4 class="footer__nav-title">Разделы</h4>
+                    <ul class="footer__nav-list">
+                        <li><a href="#services" class="footer__nav-link">Услуги</a></li>
+                        <li><a href="#about" class="footer__nav-link">О компании</a></li>
+                        <li><a href="#advantages" class="footer__nav-link">Преимущества</a></li>
+                        <li><a href="#reviews" class="footer__nav-link">Отзывы</a></li>
+                        <li><a href="#contacts" class="footer__nav-link">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="footer__contacts">
+                    <h4 class="footer__nav-title">Контакты</h4>
+                    <address class="footer__address">
+                        <a href="tel:+73833356246" class="footer__contact-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            +7 (383) 335-62-46
+                        </a>
+                        <a href="mailto:2013@mail.ru" class="footer__contact-link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            2013@mail.ru
+                        </a>
+                        <span class="footer__contact-text">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12l2 0M20 12l2 0"></path>
+                            </svg>
+                            г. Новосибирск, проспект Академика Лаврентьева, 6, офис 2
+                        </span>
+                    </address>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2026 ДокАрт. Ремонт оргтехники, заправка картриджей и расходные материалы. Новосибирск</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
